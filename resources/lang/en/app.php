@@ -1,0 +1,56 @@
+<?php
+
+return [
+    'acl' => [
+        'ask' => 'Automatio: ask above a product',
+        'settings' => 'Automatio: API key',
+    ],
+
+    'panel' => [
+        'title' => 'Ask Automatio',
+        'intro' => 'An AI agent opens real web pages and answers with the addresses it used.',
+        'no-key' => 'An API key is missing.',
+        'set-up' => 'Set it up',
+        'ask-admin' => 'Ask an administrator to add it under Settings, Automatio.',
+        'take-name' => 'Add the name of the product',
+        'take-description' => 'Check the description',
+
+        'research' => 'Ask a question',
+        'describe' => 'Write the description',
+        'check' => 'Check a text',
+        'read' => 'Read a page',
+        'researchHint' => 'For example: which certificates does this product need to be sold in the EU? The agent sees only what you write here.',
+        'describeHint' => 'The exact name and model of the product, and the page of its maker if you know it.',
+        'checkHint' => 'Paste the text whose statements should be checked.',
+        'readHint' => 'https://example.com/page',
+        'start' => 'Ask',
+        'starting' => 'Sending the question',
+        'working' => 'The agent is working. This can take a few minutes. You can leave this page and come back.',
+        'reading' => 'Reading the page',
+        'lost' => 'The connection was lost. The task keeps running.',
+        'again' => 'Try again',
+        'copy' => 'Copy',
+        'copied' => 'Copied',
+        'insert' => 'Put into the description',
+        'inserted' => 'The description is filled in below. Read it, then press "Save Product" to keep it.',
+        'fresh' => 'New question',
+        'credits' => 'credits used',
+        'note' => 'Written by an AI agent. Check it before you use it.',
+    ],
+
+    'settings' => [
+        'title' => 'Automatio',
+        'key' => 'API key',
+        'key-info' => 'Make a key in Automatio: tick "Agent runs", limit it to "Web & SEO" and "Browser", and set a spend budget. An account is free to start with 1,000 credits, no card.',
+        'make-key' => 'Make a key',
+        'stored' => 'A key is stored, encrypted. It is never shown again. Type a new one to replace it.',
+        'who' => 'Everyone with the right "Automatio: ask above a product" uses this key and its credits.',
+        'sent' => 'Only what a person writes in the panel is sent to Automatio. Orders and customers are never sent.',
+        'save' => 'Check and save',
+        'remove' => 'Remove the key',
+        'saved' => 'The key works and is saved.',
+        'removed' => 'The key is removed.',
+        'empty' => 'Paste the key first.',
+        'no-agent' => 'This key cannot run tasks. Tick "Agent runs" on the key in Automatio.',
+    ],
+];

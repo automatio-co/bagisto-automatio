@@ -1,0 +1,27 @@
+{
+    "name": "automatio/bagisto",
+    "description": "Automatio for Bagisto: an AI agent above a product answers questions, writes a description from confirmed facts and checks a text",
+    "type": "library",
+    "license": "MIT",
+    "keywords": ["bagisto", "laravel", "ecommerce", "ai", "product-description", "research"],
+    "homepage": "https://automatio.ai",
+    "support": {
+        "email": "support@automatio.ai",
+        "issues": "https://github.com/automatio-co/bagisto-automatio/issues",
+        "source": "https://github.com/automatio-co/bagisto-automatio"
+    },
+    "authors": [{ "name": "Automatio", "homepage": "https://automatio.ai" }],
+    "require": {
+        "php": "^8.2",
+        "ext-curl": "*",
+        "ext-json": "*"
+    },
+    "autoload": {
+        "psr-4": { "Automatio\\Bagisto\\": "src/" }
+    },
+    "extra": {
+        "laravel": {
+            "providers": ["Automatio\\Bagisto\\AutomatioServiceProvider"]
+        }
+    }
+}
