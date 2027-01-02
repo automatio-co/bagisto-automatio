@@ -66,7 +66,7 @@ const server = createServer(async (request, response) => {
     task.looks += 1;
     return send(200, task.looks < 2
       ? { jobId: task.id, status: "running", creditsSpent: 3 }
-      : { jobId: task.id, status: "completed", result: task.hostile ? task.text.replace(/\n---|$/, (line) => HOSTILE + line) : task.text, creditsSpent: 36 });
+      : { jobId: task.id, status: "completed", result: "I have the facts. Here is the text:\n\n=== TEXT ===\n\n" + (task.hostile ? task.text.replace(/\n---|$/, (line) => HOSTILE + line) : task.text), creditsSpent: 36 });
   }
   if (path === "/tools/web_read_url") {
     return send(200, { success: true, data: { url: body.url, title: "Example Domain", content: "# Example Domain\n\nThis page is for examples.", length: 44 } });

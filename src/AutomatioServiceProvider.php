@@ -9,7 +9,7 @@ use Illuminate\Support\ServiceProvider;
 
 class AutomatioServiceProvider extends ServiceProvider
 {
-    public const AGENT = 'bagisto-automatio/1.0.0';
+    public const AGENT = 'bagisto-automatio/1.0.1';
 
     public function register(): void
     {
